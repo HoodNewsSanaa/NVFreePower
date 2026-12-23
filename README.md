@@ -10,11 +10,10 @@
 
 ## Use it
 
-1. Install the [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0) (x64).
-2. Download `NVFreePower.exe` from [Releases](../../releases/latest) and put it in a folder of its own. It isn't signed, so
-   Windows may warn about it.
-3. Choose a limit, click **Apply** and restart Windows (Restart, not Shut down).
-4. Play or run a benchmark. If all is well, open the app and click **Keep**.
+1. Download `NVFreePower.exe` from [Releases](../../releases/latest) and put it in a folder of its own. There's nothing to
+   install. It isn't signed, so Windows may warn about it.
+2. Choose a limit, click **Apply** and restart Windows (Restart, not Shut down).
+3. Play or run a benchmark. If all is well, open the app and click **Keep**.
 
 To undo it, choose **Factory** and restart.
 

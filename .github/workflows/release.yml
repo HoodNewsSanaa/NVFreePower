@@ -22,5 +22,5 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           cd App/bin/Release/net10.0-windows/win-x64/publish
-          printf 'Only for the Predator PHN16S-71 with GPU firmware 98.05.42.00.29. Read the README first.\n\nNeeds the .NET 10 Desktop Runtime (x64).\n\nSHA-256: `%s`\n' "$(sha256sum NVFreePower.exe | cut -d' ' -f1)" > ../notes.md
+          printf 'Only for the Predator PHN16S-71 with GPU firmware 98.05.42.00.29. Read the README first.\n\nOne file, nothing to install.\n\nSHA-256: `%s`\n' "$(sha256sum NVFreePower.exe | cut -d' ' -f1)" > ../notes.md
           gh release create "$GITHUB_REF_NAME" NVFreePower.exe --title "NVFreePower $GITHUB_REF_NAME" --notes-file ../notes.md
