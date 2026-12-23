@@ -1,0 +1,5 @@
+bin/
+obj/
+data/
+*.exe
+*.user
