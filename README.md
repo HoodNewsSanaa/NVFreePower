@@ -3,10 +3,23 @@
 <p align="center">Raises the RTX 5070 Ti power limit on the Acer Predator PHN16S-71 from 115 W to up to 140 W.</p>
 <p align="center"><img src="assets/screenshot.png" width="585" alt="The app at 115 W with 140 W selected, and all safety checks passed"></p>
 
-> [!WARNING]
+> [!CAUTION]
+> **Use this at your own risk.** It runs the GPU above the power limit Acer set for this laptop.
+>
+> - **Hardware wear:** more power puts more load and heat on the voltage regulators (VRMs) that feed the GPU. That can
+>   shorten their life or damage the laptop, even if everything seems stable. The app can't measure VRM temperature.
+> - **Driver problems:** you may get crashes, black screens or lost work. The override isn't an officially supported
+>   setting, and any NVIDIA driver update could break it.
+> - **Warranty:** damage caused by this may not be covered.
+>
+> **The author is not responsible for any damage, data loss, failed hardware, lost warranty or anything else that happens
+> from using this app.** By using it, you accept these risks. It comes with no warranty of any kind; see the
+> [license](LICENSE).
+
+> [!IMPORTANT]
 > **Only for one laptop:** Predator **PHN16S-71**, RTX 5070 Ti Laptop, GPU firmware **98.05.42.00.29**. The app refuses
-> anything else. Don't remove those checks: the setting's position is different in every firmware, so a wrong one changes
-> something else. More power means more heat. Acer didn't sell this laptop with these limits. Use it at your own risk.
+> anything else. Don't remove those checks: the setting's position can differ in every firmware, so a wrong one could
+> change something else.
 
 ## Use it
 
